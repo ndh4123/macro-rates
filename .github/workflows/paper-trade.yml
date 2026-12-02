@@ -4,7 +4,10 @@ name: 모의투자 매일 기록
 
 on:
   schedule:
+    # GitHub 예약 실행은 늦거나 빠질 때가 있어서 여러 번 걸어둠 (이미 기록된 날은 건너뛰니 여러 번 돌아도 안전)
     - cron: "30 8 * * 1-5"   # 평일 08:30 UTC = 한국시간 17:30 (장 끝나고 2시간 뒤)
+    - cron: "15 11 * * 1-5"  # 한국시간 20:15 (예비)
+    - cron: "45 14 * * 1-5"  # 한국시간 23:45 (예비)
   workflow_dispatch: {}      # Actions 화면에서 'Run workflow' 버튼으로 바로 실행
 
 permissions:
